@@ -1,28 +1,28 @@
 class Hgi < Formula
   desc "Command-line client for the HG Insights MCP server"
   homepage "https://github.com/HGInsights/hgi-cli"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.2.0/hgi-v0.2.0-darwin-arm64.tar.gz"
-      sha256 "5ba36555269b403be0d59eb4be065f06c9cce719b6eb4f1fcb08414134537389"
+      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.3.0/hgi-v0.3.0-darwin-arm64.tar.gz"
+      sha256 "75794f93946e528df68d26c2457fee282c3b7e7975dcd5dc8037a4dc90b53f90"
     end
     on_intel do
-      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.2.0/hgi-v0.2.0-darwin-x64.tar.gz"
-      sha256 "34fe14878c90bc7677c681b6646b4621635f5cef8ad163a844714934075476ae"
+      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.3.0/hgi-v0.3.0-darwin-x64.tar.gz"
+      sha256 "d33b2030a047d4b44ba5e51d2a97d2fd85bf6b7e89dd14cfb8963060f3a5e8b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.2.0/hgi-v0.2.0-linux-arm64.tar.gz"
-      sha256 "fc1266ba80f17b5efa562c34dfc13cd753ed09d90c3850e777e30ac6964747f3"
+      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.3.0/hgi-v0.3.0-linux-arm64.tar.gz"
+      sha256 "cb62dd83968126377d1538f28fb6e6ceee6ae173be45f4c44780279f30ee8039"
     end
     on_intel do
-      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.2.0/hgi-v0.2.0-linux-x64.tar.gz"
-      sha256 "bc397d9d66721bcd657a374b0a6e987e6a9aa77ad5c98ccc9a89afa034ed924f"
+      url "https://github.com/HGInsights/hgi-cli/releases/download/v0.3.0/hgi-v0.3.0-linux-x64.tar.gz"
+      sha256 "84bab2d2bd6f572124a7dbe26e540011f4957777b466d4f74ddabac95261100e"
     end
   end
 
